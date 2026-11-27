@@ -1,25 +1,57 @@
+# 지유공간개발 robots.txt
+# 검색엔진과 AI 검색·답변 서비스가 공개 페이지를 모두 읽을 수 있게 열어 둡니다.
+# 서버 주소(/api/)와 관리자 화면(/admin/)만 막습니다. 회원 화면(/member/)은 각 페이지가 noindex 로 색인을 막습니다.
+
 User-agent: *
 Allow: /
 Disallow: /api/
 Disallow: /admin/
 Disallow: /cdn-cgi/
 
-# 네이버 검색로봇
+# 네이버 검색
 User-agent: Yeti
 Allow: /
 Disallow: /api/
 Disallow: /admin/
 Disallow: /cdn-cgi/
 
-# 다음 검색로봇
+# 다음 · 카카오 검색
 User-agent: Daum
+User-agent: Daumoa
 Allow: /
 Disallow: /api/
 Disallow: /admin/
 Disallow: /cdn-cgi/
 
-# 구글 검색로봇
+# 구글 검색 · Gemini
 User-agent: Googlebot
+User-agent: Googlebot-Image
+User-agent: Google-Extended
+Allow: /
+Disallow: /api/
+Disallow: /admin/
+Disallow: /cdn-cgi/
+
+# 마이크로소프트 빙 (Copilot, ChatGPT 검색이 함께 쓰는 색인)
+User-agent: Bingbot
+Allow: /
+Disallow: /api/
+Disallow: /admin/
+Disallow: /cdn-cgi/
+
+# AI 검색 · 답변 서비스 (ChatGPT, Perplexity, Claude, Apple, Meta 등)
+User-agent: OAI-SearchBot
+User-agent: ChatGPT-User
+User-agent: GPTBot
+User-agent: PerplexityBot
+User-agent: Perplexity-User
+User-agent: ClaudeBot
+User-agent: Claude-SearchBot
+User-agent: Claude-User
+User-agent: Applebot
+User-agent: Applebot-Extended
+User-agent: meta-externalagent
+User-agent: CCBot
 Allow: /
 Disallow: /api/
 Disallow: /admin/

@@ -349,7 +349,8 @@ button, input, select, textarea { font: inherit; color: inherit; }
 
 /* ---------- Footer ---------- */
 .site-footer { background: var(--bg-2); border-top: 1px solid var(--line); padding: 56px 0 32px; font-size: 14.5px; color: var(--ink-2); }
-.site-footer .grid { display: grid; grid-template-columns: 1.7fr 1fr 1fr 1fr; gap: 32px; }
+.site-footer .grid { display: grid; grid-template-columns: 1.6fr 1fr 1fr 1fr 1fr; gap: 32px; }
+@media (max-width: 1100px) { .site-footer .grid { grid-template-columns: repeat(4, 1fr); } .site-footer .grid > :first-child { grid-column: 1 / -1; } }
 .site-footer h4 { font-size: 14px; color: var(--ink); margin-bottom: 12px; }
 .site-footer li { margin-bottom: 6px; }
 .site-footer a:hover { color: var(--point-deep); }
@@ -707,3 +708,74 @@ button, input, select, textarea { font: inherit; color: inherit; }
 .btn-danger:hover { background: #c0392b; color: #fff; }
 @media (max-width: 960px) { .auth { grid-template-columns: 1fr; gap: 40px; } .my-grid { grid-template-columns: 1fr; } }
 @media (max-width: 640px) { .auth .form, .check-grid { grid-template-columns: 1fr; } .my-card { padding: 22px 18px; } }
+
+/* ===== 검색 · 답변용 블록 ===== */
+.sr-only { position: absolute; width: 1px; height: 1px; padding: 0; margin: -1px; overflow: hidden; clip: rect(0 0 0 0); white-space: nowrap; border: 0; }
+
+/* 글 머리 핵심 요약 */
+.post-body .summary-box { background: var(--point-soft); border-top: 3px solid var(--point); padding: 22px 26px 20px; margin-top: 0; }
+.post-body .summary-box .sum-h { font-size: 14px; font-weight: 700; color: var(--point-deep); margin: 0 0 2px; line-height: 1.5; }
+.post-body .summary-box li { color: var(--ink); font-size: 16px; line-height: 1.7; margin-top: 8px; }
+.post-body .summary-box li::before { background: var(--point-deep); }
+.post-body .summary-box + h2 { margin-top: 44px; }
+
+/* 글 끝 작성 주체 */
+.post-body .byline-box { margin-top: 56px; border-top: 2px solid var(--ink); padding-top: 18px; }
+.post-body .byline-box p { font-size: 14.5px; line-height: 1.75; color: var(--ink-2); margin: 0; }
+.post-body .byline-box strong { display: block; font-size: 15px; margin-bottom: 4px; color: var(--ink); }
+.post-body .byline-box .links { margin-top: 12px; display: flex; gap: 18px; flex-wrap: wrap; }
+.post-aside ul + h4 { margin-top: 4px; }
+
+/* 사업영역 한눈에 보기 */
+.answer-sec { padding: 56px 0 0; }
+.answer { display: grid; grid-template-columns: minmax(0, 1.15fr) minmax(0, 1fr); gap: 48px; border: 1px solid var(--line); border-top: 3px solid var(--point); background: #fff; padding: 32px 36px; }
+.answer h2 { font-size: clamp(21px, 2.3vw, 26px); line-height: 1.4; margin-bottom: 14px; }
+.answer-main p { color: var(--ink-2); font-size: 16.5px; line-height: 1.8; margin: 0; }
+.answer-main .answer-more { margin-top: 18px; font-size: 14.5px; display: flex; flex-wrap: wrap; gap: 6px 16px; align-items: baseline; }
+.answer-more span { color: var(--ink-3); font-size: 13.5px; }
+.answer-facts { margin: 0; align-self: start; }
+.answer-facts div { display: grid; grid-template-columns: 88px minmax(0, 1fr); gap: 14px; padding: 12px 0; border-top: 1px solid var(--line-2); }
+.answer-facts div:first-child { border-top: 0; padding-top: 2px; }
+.answer-facts dt { font-size: 13.5px; font-weight: 700; color: var(--ink-3); line-height: 1.6; }
+.answer-facts dd { margin: 0; font-size: 15px; line-height: 1.6; color: var(--ink); }
+@media (max-width: 900px) { .answer { grid-template-columns: 1fr; gap: 22px; padding: 26px 22px; } .answer-sec { padding-top: 40px; } }
+
+/* 주제 칩 · 찾기 */
+.chip-nav { display: flex; flex-wrap: wrap; gap: 8px; margin-top: 28px; }
+.chip-nav a { display: inline-flex; gap: 6px; align-items: baseline; border: 1px solid var(--line); background: #fff; border-radius: 999px; padding: 7px 15px; font-size: 14.5px; font-weight: 600; color: var(--ink-2); }
+.chip-nav a span { font-size: 12.5px; color: var(--ink-3); font-weight: 500; }
+.chip-nav a:hover { border-color: var(--point); color: var(--point-deep); }
+.filter { margin-top: 22px; max-width: 560px; }
+.filter input { width: 100%; padding: 13px 16px; border: 1.5px solid var(--line); border-radius: var(--radius); background: #fff; font-size: 16px; }
+.filter input:focus { border-color: var(--point); outline: 2px solid var(--point-soft); }
+.filter-count { margin: 8px 0 0; font-size: 14px; color: var(--ink-3); min-height: 1.4em; }
+[data-group][hidden], [data-item][hidden] { display: none !important; }
+.faq .src-link { margin: 12px 0 0; font-size: 14px; color: var(--ink-3); }
+.faq .src-link a { margin-left: 6px; }
+
+/* 자료 링크 묶음 */
+.res-links { display: grid; grid-template-columns: repeat(3, 1fr); gap: 20px; }
+.res-links a { display: block; padding: 24px 26px; border: 1px solid var(--line); background: #fff; }
+.res-links a:hover { border-color: var(--ink); }
+.res-links small { display: block; color: var(--ink-3); font-size: 13px; margin-bottom: 4px; }
+.res-links strong { display: block; font-family: var(--serif); font-size: 19px; margin-bottom: 8px; }
+.res-links span { display: block; font-size: 14.5px; color: var(--ink-2); line-height: 1.65; }
+@media (max-width: 860px) { .res-links { grid-template-columns: 1fr; } }
+
+/* 용어사전 */
+.glossary { margin: 0; border-top: 1px solid var(--ink); }
+.glossary .term { display: grid; grid-template-columns: 260px minmax(0, 1fr); gap: 28px; padding: 22px 0; border-bottom: 1px solid var(--line); scroll-margin-top: 96px; }
+.glossary dt { font-weight: 700; font-size: 18px; line-height: 1.45; }
+.glossary dt .en { display: block; font-size: 13.5px; font-weight: 500; color: var(--ink-3); margin-top: 4px; }
+.glossary dd { margin: 0; }
+.glossary dd p { margin: 0 0 8px; color: var(--ink-2); line-height: 1.8; max-width: 72ch; }
+.glossary dd .text-link { font-size: 14.5px; }
+.glossary .term:target { background: var(--point-soft); box-shadow: -16px 0 0 var(--point-soft), 16px 0 0 var(--point-soft); }
+@media (max-width: 720px) { .glossary .term { grid-template-columns: 1fr; gap: 6px; padding: 18px 0; } }
+
+/* 서비스 지역 */
+.area-cols .col h3 { font-size: 18px; margin-bottom: 8px; }
+.area-cols .col p, .area-std .col p { color: var(--ink-2); font-size: 15.5px; line-height: 1.75; margin: 0; }
+.area-std { gap: 32px 48px; }
+.area-std .col { border-top: 2px solid var(--ink); padding-top: 16px; }
+.area-std .col h3 { font-size: 17px; margin-bottom: 8px; }

@@ -32,10 +32,12 @@ ORG = {
         {"@type": "AdministrativeArea", "name": "서울특별시"},
         {"@type": "AdministrativeArea", "name": "경기도"},
         {"@type": "AdministrativeArea", "name": "인천광역시"},
-    ],
+    ] + [{"@type": "City", "name": c} for c in ("화성시", "수원시", "용인시", "오산시", "평택시", "안성시")],
+    "hasMap": "https://map.naver.com/p/search/%EA%B2%BD%EA%B8%B0%EB%8F%84%20%ED%99%94%EC%84%B1%EC%8B%9C%20%EB%B3%91%EC%A0%90%EA%B5%AC%20%EA%B2%BD%EA%B8%B0%EB%8C%80%EB%A1%9C%201014",
     "knowsAbout": [
         "건물 종합시설관리", "시설관리 FM", "자산관리 PM", "임대차 관리", "공실 관리",
         "임차사 관리", "공실 개발", "건물 자산가치 증대", "인테리어 PM", "공간 운영", "노후건물 개선",
+        "건물 법정점검", "관리비 산정", "상가 임대차", "용도변경", "그린리모델링", "중소형 빌딩 관리",
     ],
     "slogan": "공실을 수익공간으로, 건물을 운영자산으로",
     "hasOfferCatalog": {
@@ -178,8 +180,8 @@ def faq_from_html(s):
 
 changed = 0
 for f in sorted(glob.glob('**/*.html', recursive=True)):
-    if f.startswith('naver9935') or f.startswith('insights'):
-        continue
+    if f.startswith(('naver9935', 'insights', 'admin/', 'member/')) or f in ('faq.html', 'glossary.html', 'areas.html'):
+        continue  # 인사이트·허브 페이지는 각 생성기가 구조화 데이터를 직접 넣는다
     s = open(f, encoding='utf-8').read()
 
     # --- 타이틀 · 설명 · 키워드

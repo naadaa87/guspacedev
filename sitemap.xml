@@ -1,129 +1,220 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
+<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:image="http://www.google.com/schemas/sitemap-image/1.1">
   <url>
     <loc>https://guspace.kr/</loc>
-    <lastmod>2026-10-27</lastmod>
+    <lastmod>2026-11-27</lastmod>
     <changefreq>weekly</changefreq>
     <priority>1.0</priority>
+    <image:image><image:loc>https://guspace.kr/assets/img/dev-shell-to-lounge.webp</image:loc></image:image>
   </url>
   <url>
     <loc>https://guspace.kr/business</loc>
-    <lastmod>2026-10-27</lastmod>
+    <lastmod>2026-11-27</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.9</priority>
+    <image:image><image:loc>https://guspace.kr/assets/img/dev-city-collage.webp</image:loc></image:image>
   </url>
   <url>
     <loc>https://guspace.kr/business/fm</loc>
-    <lastmod>2026-10-27</lastmod>
+    <lastmod>2026-11-27</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.9</priority>
-  </url>
-  <url>
-    <loc>https://guspace.kr/business/leasing</loc>
-    <lastmod>2026-10-27</lastmod>
-    <changefreq>monthly</changefreq>
-    <priority>0.9</priority>
-  </url>
-  <url>
-    <loc>https://guspace.kr/business/pm</loc>
-    <lastmod>2026-10-27</lastmod>
-    <changefreq>monthly</changefreq>
-    <priority>0.9</priority>
-  </url>
-  <url>
-    <loc>https://guspace.kr/business/value-up</loc>
-    <lastmod>2026-10-27</lastmod>
-    <changefreq>monthly</changefreq>
-    <priority>0.9</priority>
-  </url>
-  <url>
-    <loc>https://guspace.kr/about</loc>
-    <lastmod>2026-10-27</lastmod>
-    <changefreq>monthly</changefreq>
-    <priority>0.8</priority>
+    <image:image><image:loc>https://guspace.kr/assets/img/retail-fm-collage-1.webp</image:loc></image:image>
   </url>
   <url>
     <loc>https://guspace.kr/business/green</loc>
-    <lastmod>2026-10-27</lastmod>
+    <lastmod>2026-11-27</lastmod>
     <changefreq>monthly</changefreq>
-    <priority>0.8</priority>
+    <priority>0.9</priority>
+    <image:image><image:loc>https://guspace.kr/assets/img/fac-hvac-rooftop.webp</image:loc></image:image>
   </url>
   <url>
     <loc>https://guspace.kr/business/interior-pm</loc>
-    <lastmod>2026-10-27</lastmod>
+    <lastmod>2026-11-27</lastmod>
     <changefreq>monthly</changefreq>
-    <priority>0.8</priority>
+    <priority>0.9</priority>
+    <image:image><image:loc>https://guspace.kr/assets/img/dev-design-studio.webp</image:loc></image:image>
+  </url>
+  <url>
+    <loc>https://guspace.kr/business/leasing</loc>
+    <lastmod>2026-11-27</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.9</priority>
+    <image:image><image:loc>https://guspace.kr/assets/img/dev-cafe-street.webp</image:loc></image:image>
+  </url>
+  <url>
+    <loc>https://guspace.kr/business/pm</loc>
+    <lastmod>2026-11-27</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.9</priority>
+    <image:image><image:loc>https://guspace.kr/assets/img/sec-id-check.webp</image:loc></image:image>
   </url>
   <url>
     <loc>https://guspace.kr/business/space-operation</loc>
-    <lastmod>2026-10-27</lastmod>
+    <lastmod>2026-11-27</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.9</priority>
+    <image:image><image:loc>https://guspace.kr/assets/img/dev-lounge-cowork.webp</image:loc></image:image>
+  </url>
+  <url>
+    <loc>https://guspace.kr/business/value-up</loc>
+    <lastmod>2026-11-27</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.9</priority>
+    <image:image><image:loc>https://guspace.kr/assets/img/dev-mixed-use.webp</image:loc></image:image>
+  </url>
+  <url>
+    <loc>https://guspace.kr/about</loc>
+    <lastmod>2026-11-27</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
+    <image:image><image:loc>https://guspace.kr/assets/img/dev-model-meeting.webp</image:loc></image:image>
+  </url>
+  <url>
+    <loc>https://guspace.kr/areas</loc>
+    <lastmod>2026-11-27</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+    <image:image><image:loc>https://guspace.kr/assets/img/dev-city-collage.webp</image:loc></image:image>
   </url>
   <url>
     <loc>https://guspace.kr/clients</loc>
-    <lastmod>2026-10-27</lastmod>
+    <lastmod>2026-11-27</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
+    <image:image><image:loc>https://guspace.kr/assets/img/dev-shell-to-lounge.webp</image:loc></image:image>
   </url>
   <url>
     <loc>https://guspace.kr/contact</loc>
-    <lastmod>2026-10-27</lastmod>
+    <lastmod>2026-11-27</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
+    <image:image><image:loc>https://guspace.kr/assets/img/dev-shell-to-lounge.webp</image:loc></image:image>
+  </url>
+  <url>
+    <loc>https://guspace.kr/faq</loc>
+    <lastmod>2026-11-27</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+    <image:image><image:loc>https://guspace.kr/assets/img/guc-pm-meeting.webp</image:loc></image:image>
+  </url>
+  <url>
+    <loc>https://guspace.kr/glossary</loc>
+    <lastmod>2026-11-27</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+    <image:image><image:loc>https://guspace.kr/assets/img/guc-exterior-inspection.webp</image:loc></image:image>
   </url>
   <url>
     <loc>https://guspace.kr/insights</loc>
-    <lastmod>2026-10-27</lastmod>
-    <changefreq>monthly</changefreq>
+    <lastmod>2026-11-27</lastmod>
+    <changefreq>weekly</changefreq>
     <priority>0.8</priority>
+    <image:image><image:loc>https://guspace.kr/assets/img/dev-design-meeting.webp</image:loc></image:image>
   </url>
   <url>
     <loc>https://guspace.kr/process</loc>
-    <lastmod>2026-10-27</lastmod>
+    <lastmod>2026-11-27</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
+    <image:image><image:loc>https://guspace.kr/assets/img/dev-design-meeting.webp</image:loc></image:image>
+  </url>
+  <url>
+    <loc>https://guspace.kr/insights/change-of-use</loc>
+    <lastmod>2026-11-27</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+    <image:image><image:loc>https://guspace.kr/assets/img/dev-design-studio.webp</image:loc></image:image>
+  </url>
+  <url>
+    <loc>https://guspace.kr/insights/choose-management-company</loc>
+    <lastmod>2026-11-27</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+    <image:image><image:loc>https://guspace.kr/assets/img/guc-dd-inspection.webp</image:loc></image:image>
+  </url>
+  <url>
+    <loc>https://guspace.kr/insights/cut-operating-cost</loc>
+    <lastmod>2026-11-27</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+    <image:image><image:loc>https://guspace.kr/assets/img/fac-hvac-rooftop.webp</image:loc></image:image>
+  </url>
+  <url>
+    <loc>https://guspace.kr/insights/fm-pm-am</loc>
+    <lastmod>2026-11-27</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+    <image:image><image:loc>https://guspace.kr/assets/img/guc-pm-meeting.webp</image:loc></image:image>
   </url>
   <url>
     <loc>https://guspace.kr/insights/fm-quote-reading</loc>
-    <lastmod>2026-10-27</lastmod>
+    <lastmod>2026-11-27</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
+    <image:image><image:loc>https://guspace.kr/assets/img/fac-equipment-check.webp</image:loc></image:image>
   </url>
   <url>
     <loc>https://guspace.kr/insights/lease-renewal</loc>
-    <lastmod>2026-10-27</lastmod>
+    <lastmod>2026-11-27</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
+    <image:image><image:loc>https://guspace.kr/assets/img/sec-lobby-gate.webp</image:loc></image:image>
+  </url>
+  <url>
+    <loc>https://guspace.kr/insights/legal-inspection-calendar</loc>
+    <lastmod>2026-11-27</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+    <image:image><image:loc>https://guspace.kr/assets/img/fac-pump-room.webp</image:loc></image:image>
   </url>
   <url>
     <loc>https://guspace.kr/insights/maintenance-fee</loc>
-    <lastmod>2026-10-27</lastmod>
+    <lastmod>2026-11-27</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
+    <image:image><image:loc>https://guspace.kr/assets/img/clean-lobby.webp</image:loc></image:image>
   </url>
   <url>
     <loc>https://guspace.kr/insights/old-building-priority</loc>
-    <lastmod>2026-10-27</lastmod>
+    <lastmod>2026-11-27</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
+    <image:image><image:loc>https://guspace.kr/assets/img/dev-shell-to-lounge.webp</image:loc></image:image>
+  </url>
+  <url>
+    <loc>https://guspace.kr/insights/small-building-management</loc>
+    <lastmod>2026-11-27</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+    <image:image><image:loc>https://guspace.kr/assets/img/clean-facade.webp</image:loc></image:image>
   </url>
   <url>
     <loc>https://guspace.kr/insights/staffing-hours</loc>
-    <lastmod>2026-10-27</lastmod>
+    <lastmod>2026-11-27</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
+    <image:image><image:loc>https://guspace.kr/assets/img/fac-thermal-electric.webp</image:loc></image:image>
+  </url>
+  <url>
+    <loc>https://guspace.kr/insights/tenant-attraction</loc>
+    <lastmod>2026-11-27</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+    <image:image><image:loc>https://guspace.kr/assets/img/dev-mixed-use.webp</image:loc></image:image>
   </url>
   <url>
     <loc>https://guspace.kr/insights/vacancy-causes</loc>
-    <lastmod>2026-10-27</lastmod>
+    <lastmod>2026-11-27</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
+    <image:image><image:loc>https://guspace.kr/assets/img/dev-cafe-street.webp</image:loc></image:image>
   </url>
   <url>
     <loc>https://guspace.kr/privacy</loc>
-    <lastmod>2026-10-27</lastmod>
+    <lastmod>2026-11-27</lastmod>
     <changefreq>yearly</changefreq>
     <priority>0.3</priority>
+    <image:image><image:loc>https://guspace.kr/assets/img/dev-shell-to-lounge.webp</image:loc></image:image>
   </url>
 </urlset>
